@@ -1,0 +1,5 @@
+Odradjeno je postavljanje kockica na stazi, njihovo bojenje.
+Sledece je u planu postavljanje glave kocke, njeno ponasanje kao i sama logika igre.
+
+
+!https://github.com/MATF-RG19/RG71-color-cube/blob/master/Slike%20izvestaja/prviIzvestaj.png(Slika prvog izvestaja)!
